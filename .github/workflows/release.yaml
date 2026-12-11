@@ -51,10 +51,10 @@ jobs:
       - uses: Swatinem/rust-cache@c19371144df3bb44fab255c43d04cbc2ab54d1c4 # v2.9.1
         with:
           shared-key: build
-      - uses: taiki-e/install-action@dcad28ece20a148ca13d628754e681c1da4ca264 # cargo-deny
+      - uses: taiki-e/install-action@db49520a00621f54f9a5cb55b79cefd508358e36 # cargo-deny
         with:
           tool: cargo-deny
-      - uses: taiki-e/install-action@dcad28ece20a148ca13d628754e681c1da4ca264 # cargo-machete
+      - uses: taiki-e/install-action@d1f46aeef43c06000c40ca284ab1b78793bc5763 # cargo-machete
         with:
           tool: cargo-machete
       - name: cargo deny
